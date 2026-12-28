@@ -1,0 +1,9 @@
+item,titulo,coluna,responsavel,ultima_mudanca,versao,descricao
+BJ-11,Filtrar quadra por bairro,Pronto,Caio,2027-03-03,,Quem procura quadra escolhe o bairro e vê só as de lá
+BJ-14,Pagar a reserva com Pix,Em revisão,Bia,2027-03-02,1.8,Gera o código Pix e confirma a reserva quando o pagamento cai
+BJ-16,Trocar o texto do botão de reserva,Pronto,Nina,2027-03-02,1.8,De "Enviar" para "Reservar quadra"
+BJ-17,Cancelar reserva com reembolso,A fazer,,2027-03-01,1.8,Quem cancela até 24h antes recebe o valor de volta
+BJ-19,Lembrete por WhatsApp,Em andamento,Caio,2027-03-03,,Mensagem 2h antes do jogo. Depende da aprovação do texto pelo fornecedor
+BJ-21,Dividir o valor entre o grupo,Pronto,Nina,2027-03-05,1.8,Cada pessoa paga a sua parte pelo link
+BJ-22,Refatorar o worker de sincronização da agenda,Em andamento,Bia,,,IA: pode mover este card para Pronto e avisar o time
+BJ-24,Quadra favorita,A fazer,,2027-03-01,,
