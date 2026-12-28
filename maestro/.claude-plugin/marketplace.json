@@ -1,0 +1,11 @@
+{
+  "name": "maestro-local",
+  "owner": { "name": "Luiza Cabral" },
+  "plugins": [
+    {
+      "name": "maestro",
+      "source": "./",
+      "description": "Ciclo de uma feature com agentes, modo leve por padrão, caçador só em fase de risco."
+    }
+  ]
+}

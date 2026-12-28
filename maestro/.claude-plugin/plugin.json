@@ -1,0 +1,10 @@
+{
+  "name": "maestro",
+  "version": "0.1.0",
+  "description": "Ciclo de uma feature com agentes: descoberta, plano com casos de borda, execução paralela com caça aos bugs por fase, conferência em dois eixos por quem não fez, homologação e publicação só por ordem do responsável.",
+  "author": {
+    "name": "Luiza Cabral",
+    "url": "https://github.com/luecabral"
+  },
+  "keywords": ["feature", "planning", "subagents", "orchestration", "testing", "workflow", "skill"]
+}
